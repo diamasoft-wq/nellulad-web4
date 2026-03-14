@@ -1,0 +1,6 @@
+tesseract-ocr
+tesseract-ocr-spa
+libreoffice
+libgl1
+freeglut3-dev
+libgtk2.0-dev
